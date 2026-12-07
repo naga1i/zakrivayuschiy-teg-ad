@@ -1,1 +1,3 @@
-https://github.com/Manya-Mari/zakrivayuschiy-teg-ad
+# Закрывающий тег
+
+https://naga1i.github.io/zakrivayuschiy-teg-ad/
